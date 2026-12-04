@@ -1,6 +1,6 @@
 # Individual project: fit set
 
-### Description:
+## Description:
 
 Fit Set is a web application for managing personal workout programs, tracking sets with smart timers, and planning daily nutrition. The platform provides an intuitive interface to organize exercises by days of the week, run workouts in manual or fully automated timer modes, build daily meal plans, and listen to background music with cloud synchronization for registered users.
 
@@ -8,7 +8,7 @@ Fit Set is a web application for managing personal workout programs, tracking se
 
 ---
 
-### Features:
+## Features:
 
 1. **Authentication page:**
    - User registration with display name, email, and password (with show/hide password toggle).
@@ -89,7 +89,7 @@ Fit Set is a web application for managing personal workout programs, tracking se
 
 ---
 
-### Color coding:
+## Color coding:
 
 - **Workout Timer & Progress:**
   - Green (`#28a745` / `#2ea043`) — active work phase, completed sets, and active navigation states
@@ -98,7 +98,7 @@ Fit Set is a web application for managing personal workout programs, tracking se
 
 ---
 
-### Stages of implementation:
+## Stages of implementation:
 
 1. **Interface design:**
    - Develop responsive layouts for authentication, homepage, workout session, exercise library, and nutrition planner.
@@ -123,7 +123,7 @@ Fit Set is a web application for managing personal workout programs, tracking se
 
 ---
 
-### Advantages of using:
+## Advantages of using:
 
 - Complete all-in-one fitness workspace combining workouts, rest timers, nutrition, and music.
 - Choice between flexible **Manual** pacing and hands-free **Automatic** timer workouts with audio cues.
@@ -136,7 +136,7 @@ Fit Set is a web application for managing personal workout programs, tracking se
 
 ---
 
-### Technologies used:
+## Technologies used:
 
 1. **Programming languages:**
    - **TypeScript**
