@@ -1,4 +1,4 @@
-# Individual project: fit set
+# Individual project: Fit Set
 
 ## Description:
 
