@@ -8,7 +8,7 @@ Fit Set is a web application for managing personal workout programs, tracking se
 
 ## Features:
 
-1\. **Authentication page:**
+1. **Authentication page:**
 
 - User registration with display name, email, and password (with show/hide password toggle).
 - Login and logout functionality with a confirmation modal.
@@ -16,7 +16,7 @@ Fit Set is a web application for managing personal workout programs, tracking se
 
 ![Auth](/public/readme/auth-page.png)
 
-2\. **Homepage:**
+2. **Homepage & Dashboard:**
 
 - Personalized greeting with the current day of the week.
 - Workout notification board displaying today's scheduled workout theme and planned exercise count, or a rest and recovery day notice.
@@ -24,7 +24,9 @@ Fit Set is a web application for managing personal workout programs, tracking se
 - Overview of the active weekly workout schedule with today's day highlighted.
 - Summary board of the selected meal plan for today with scheduled meal times and quick navigation to edit.
 
-3\. **Workout page (Manual & Automatic Modes):**
+![Dashboard](/public/readme/dashboard.png)
+
+3. **Workout page (Manual & Automatic Modes):**
 
 - Interactive workout session filtered by the selected or current day of the week, with quick switching between exercises.
 - **Manual Mode:**
@@ -43,7 +45,7 @@ Fit Set is a web application for managing personal workout programs, tracking se
 
 ![Workout-settings-modal](/public/readme/workout-settings-modal.png)
 
-4\. **Exercises page:**
+4. **Exercises page:**
 
 - Full `CRUD` management for personal exercises (create, edit, delete single or delete all with confirmation modal).
 - Detailed exercise cards displaying target muscles, step-by-step technique, hands mode (simultaneous or alternating), palm position, and breathing cues.
@@ -57,7 +59,7 @@ Fit Set is a web application for managing personal workout programs, tracking se
 
 ![Exercise-form](/public/readme/exercise-form.png)
 
-5\. **Nutrition page:**
+5. **Nutrition page:**
 
 - Structured food and meal database categorized into 8 groups: `Simple Carbs`, `Complex Carbs`, `Protein`, `Fats`, `Fiber`, `Sauce`, `Shakes`, and `Dessert`.
 - Full `CRUD` management for products, portions, preparation notes, and display order.
@@ -68,7 +70,7 @@ Fit Set is a web application for managing personal workout programs, tracking se
 
 ![Nutrition](/public/readme/nutrition-page.png)
 
-6\. **Built-in Music Player:**
+6. **Built-in Music Player:**
 
 - Persistent bottom audio player across all pages with a collapsible floating mini-pill mode and outside-click auto-minimize.
 - **Online Radio** mode featuring 8 preset electronic, synthwave, and gym radio streams.
@@ -77,7 +79,7 @@ Fit Set is a web application for managing personal workout programs, tracking se
 
 ![Music-player](/public/readme/music-player.png)
 
-7\. **Header, User Settings Menu & Modals:**
+7. **Header, User Settings Menu & Modals:**
 
 - Navigation links for Workout, Exercises, and Nutrition, plus brand logo link to Homepage.
 - **Smart Theme System (Auto & Manual):**
