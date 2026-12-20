@@ -8,6 +8,7 @@ import { translateDay } from "../../i18n";
 import type { UserProfile } from "../../types/user";
 import type { WeekDay } from "../../types/exercise";
 import styles from "./HomePage.module.css";
+import { Footer } from "../../components/Footer/Footer";
 
 interface HomePageProps {
   user: UserProfile;
@@ -52,6 +53,7 @@ export const HomePage = ({ user }: HomePageProps) => {
       <TodayNutritionBoard />
 
       <WorkoutScheduleBoard exercises={exercises} todayName={todayName} />
+      <Footer />
     </div>
   );
 };

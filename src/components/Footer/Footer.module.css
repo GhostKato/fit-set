@@ -1,0 +1,88 @@
+.footer {
+  width: 100%;
+  margin-top: auto;
+  padding: 16px 0 8px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.authorBadge {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 6px 14px;
+  border-radius: 12px;
+  border: 1.5px solid transparent;
+  background-color: transparent;
+  text-decoration: none;
+  white-space: nowrap;
+  transition:
+    border-color 0.2s ease,
+    transform 0.15s ease;
+}
+
+.authorBadge:hover {
+  border-color: var(--accent);
+}
+
+.authorBadge:active {
+  transform: scale(0.98);
+}
+
+.authorLogoWrap {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 30px;
+  height: 30px;
+  padding: 2px;
+  border-radius: 7px;
+  background-color: #1a1c1e;
+  flex-shrink: 0;
+}
+
+.authorLogo {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  transition:
+    transform 0.2s ease,
+    filter 0.2s ease;
+}
+
+.authorBadge:hover .authorLogo {
+  transform: scale(1.1);
+  filter: drop-shadow(0 0 6px rgba(56, 189, 248, 0.75));
+}
+
+.authorText {
+  font-size: 14px;
+  color: var(--text-subtle);
+  transition: color 0.2s ease;
+}
+
+.authorText strong {
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.authorBadge:hover .authorText {
+  color: var(--text-primary);
+}
+
+@media (min-width: 2200px) {
+  .footer {
+    margin-top: auto;
+    padding: 20px 0 12px;
+  }
+
+  .authorLogoWrap {
+    width: 30px;
+    height: 30px;
+  }
+
+  .authorText {
+    font-size: 16px;
+  }
+}
