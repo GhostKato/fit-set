@@ -37,8 +37,16 @@ export const EMPTY_DAILY_SELECTION: DailyMealSelection = {
   dinner: [],
 };
 
+const getLocalToday = () => {
+  const now = new Date();
+  const year = now.getFullYear();
+  const month = String(now.getMonth() + 1).padStart(2, "0");
+  const day = String(now.getDate()).padStart(2, "0");
+  return `${year}-${month}-${day}`;
+};
+
 const getTodayDocId = (userId: string) => {
-  const today = new Date().toISOString().split("T")[0];
+  const today = getLocalToday();
   return `${userId}_${today}`;
 };
 
@@ -103,7 +111,7 @@ export const deleteAllUserNutrition = async (): Promise<void> => {
     batch.delete(docSnap.ref);
   });
 
-  const today = new Date().toISOString().split("T")[0];
+  const today = getLocalToday();
   const dailyDocRef = doc(db, DAILY_COLLECTION, getTodayDocId(user.uid));
   batch.set(dailyDocRef, {
     userId: user.uid,
@@ -158,7 +166,7 @@ export const saveTodaySelectionToDb = async (
   const user = auth.currentUser;
   if (!user) throw new Error("Пользователь не авторизован");
 
-  const today = new Date().toISOString().split("T")[0];
+  const today = getLocalToday();
   const docRef = doc(db, DAILY_COLLECTION, getTodayDocId(user.uid));
   await setDoc(docRef, {
     userId: user.uid,
