@@ -1,0 +1,21 @@
+{
+  "name": "Fit Set",
+  "short_name": "Fit Set",
+  "description": "Personal workout programs, set timers, and daily nutrition",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#121417",
+  "theme_color": "#28a745",
+  "icons": [
+    {
+      "src": "/android-chrome-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/android-chrome-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

@@ -4,7 +4,7 @@
 
 Fit Set is a web application for managing personal workout programs, tracking sets with smart timers, and planning daily nutrition. The platform provides an intuitive interface to organize exercises by days of the week, run workouts in manual or fully automated timer modes, build daily meal plans, and listen to background music with cloud synchronization for registered users.
 
-![Homepage](/public/readme/home-page.png)
+![Homepage](/public/img/readme/home-page.png)
 
 ## Features:
 
@@ -14,7 +14,7 @@ Fit Set is a web application for managing personal workout programs, tracking se
 - Login and logout functionality with a confirmation modal.
 - Instant language switcher (`EN`, `UA`, `RU`) available directly on the authentication screen.
 
-![Auth](/public/readme/auth-page.png)
+![Auth](/public/img/readme/auth-page.png)
 
 2. **Homepage & Dashboard:**
 
@@ -24,7 +24,7 @@ Fit Set is a web application for managing personal workout programs, tracking se
 - Overview of the active weekly workout schedule with today's day highlighted.
 - Summary board of the selected meal plan for today with scheduled meal times and quick navigation to edit.
 
-![Dashboard](/public/readme/dashboard.png)
+![Dashboard](/public/img/readme/dashboard.png)
 
 3. **Workout page (Manual & Automatic Modes):**
 
@@ -41,9 +41,9 @@ Fit Set is a web application for managing personal workout programs, tracking se
   - Sequential set tracking pills (prevents accidental out-of-order toggling), per-exercise set reset, and a segmented overall workout progress bar.
   - Synthesized `Web Audio API` sound alerts (boosted via `GainNode`) for set start, 10-second and 5-second preparation warnings, set completion, exercise completion, and workout finish.
 
-![Workout](/public/readme/workout-page.png)
+![Workout](/public/img/readme/workout-page.png)
 
-![Workout-settings-modal](/public/readme/workout-settings-modal.png)
+![Workout-settings-modal](/public/img/readme/workout-settings-modal.png)
 
 4. **Exercises page:**
 
@@ -55,9 +55,9 @@ Fit Set is a web application for managing personal workout programs, tracking se
 - Filtering tabs by day of the week, all active exercises, or inactive exercises.
 - One-click seeding of a pre-built multi-language starter workout program (`Push`, `Pull`, `Lower Body & Core`).
 
-![Exercises](/public/readme/exercises-page.png)
+![Exercises](/public/img/readme/exercises-page.png)
 
-![Exercise-form](/public/readme/exercise-form.png)
+![Exercise-form](/public/img/readme/exercise-form.png)
 
 5. **Nutrition page:**
 
@@ -68,7 +68,7 @@ Fit Set is a web application for managing personal workout programs, tracking se
 - Editable meal schedule times (e.g., `8.00 – 9.00`) synced to the cloud.
 - One-click seeding of a pre-built default nutrition plan in the active language.
 
-![Nutrition](/public/readme/nutrition-page.png)
+![Nutrition](/public/img/readme/nutrition-page.png)
 
 6. **Built-in Music Player:**
 
@@ -77,7 +77,7 @@ Fit Set is a web application for managing personal workout programs, tracking se
 - **My Music** mode with automatic device detection: folder picker (`webkitdirectory`) on desktop and multi-file picker on mobile devices, supporting sequential and shuffle playback.
 - Animated equalizer and integration with the browser `Media Session API` for lock-screen and hardware media controls.
 
-![Music-player](/public/readme/music-player.png)
+![Music-player](/public/img/readme/music-player.png)
 
 7. **Header, User Settings Menu & Modals:**
 
@@ -88,11 +88,11 @@ Fit Set is a web application for managing personal workout programs, tracking se
 - Instant UI language switching between **English (`EN`)**, **Ukrainian (`UA`)**, and **Russian (`RU`)** persisted in `localStorage`.
 - Reusable confirmation modal (`Escape` key and backdrop click support) for destructive actions and account logout.
 
-![Settings-theme](/public/readme/settings-theme.png)
+![Settings-theme](/public/img/readme/settings-theme.png)
 
-![Confirm-modal](/public/readme/confirm-modal.png)
+![Confirm-modal](/public/img/readme/confirm-modal.png)
 
-![Light-theme](/public/readme/light-theme.png)
+![Light-theme](/public/img/readme/light-theme.png)
 
 ## Color coding:
 
